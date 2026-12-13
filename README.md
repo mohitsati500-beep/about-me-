@@ -24,9 +24,17 @@
 - **[ANN Network Intrusion Detection](https://github.com/mohitsati500-beep/Ann-model)** — An artificial neural network experiment for classifying network traffic.
 - **[Student Placement API](https://github.com/mohitsati500-beep/Model)** — A small FastAPI prototype that accepts student data and returns a placement status.
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 
-**Python** · **TensorFlow** · **Keras** · **scikit-learn** · **FastAPI** · **Pandas** · **NumPy** · **Matplotlib**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mohitsati500-beep/Mohit-sati/main/assets/tech-stack.svg" width="100%" alt="Mohit's technology overview: programming languages, AI and machine learning, Generative AI, security tools, and platforms" />
+</p>
+
+- **Languages:** Python · HTML · CSS · JavaScript · Bash
+- **AI/ML & Data:** Generative AI *(exploring)* · TensorFlow · Keras · scikit-learn · Pandas · NumPy · Matplotlib
+- **Backend:** FastAPI
+- **Cybersecurity learning:** Burp Suite · TryHackMe · Hack The Box · Kali Linux
+- **Platforms:** Linux · GitHub
 
 ### 📊 GitHub Stats
 
